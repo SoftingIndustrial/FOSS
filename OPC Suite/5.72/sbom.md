@@ -19,7 +19,7 @@ Vulnerabilities | 0
 
 Name | Version | Type | Supplier | License
 | -------- | -------- | -------- | -------- | -------- 
-frontend | 6.90.1 | FRAMEWORK |  | Commercial
+opcua_cpp_sdk | 6.90.1 | FRAMEWORK |  | Commercial
 frontend | 0.1.0 | LIBRARY |  | Commercial
 common | 0.1.0 | LIBRARY |  | Commercial
 ec_log_rs | 0.1.0 | LIBRARY |  | Commercial
