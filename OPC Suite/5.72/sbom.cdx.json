@@ -33,7 +33,7 @@
       "bom-ref" : "opcuacpptk@6.90.1",
       "author" : "Softing Industrial Automation GmbH",
       "group" : "Softing Industrial Automation GmbH",
-      "name" : "frontend",
+      "name" : "opcua_cpp_sdk",
       "version" : "6.90.1",
       "licenses" : [
         {
