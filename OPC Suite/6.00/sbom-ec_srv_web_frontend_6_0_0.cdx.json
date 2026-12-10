@@ -1,0 +1,1470 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:be0f45fe-ff2e-4aa8-9d8e-8e4bdf13ef09",
+  "metadata": {
+    "timestamp": "2026-12-08T15:03:35.402Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "npm",
+          "version": "11.19.0"
+        },
+        {
+          "type": "application",
+          "name": "cyclonedx-npm",
+          "group": "@cyclonedx",
+          "version": "7.0.1",
+          "author": "Jan Kowalleck",
+          "description": "Create CycloneDX Software Bill of Materials (SBOM) from NPM projects.",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/CycloneDX/cyclonedx-node-npm.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-node-npm#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-node-npm/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=20.18.0"
+            },
+            {
+              "name": "cdx:npm:package:constraint:engine:npm",
+              "value": ">=9"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "cyclonedx-library",
+          "group": "@cyclonedx",
+          "version": "10.5.1",
+          "author": "Jan Kowalleck",
+          "description": "Core functionality of CycloneDX for JavaScript (Node.js or WebBrowser).",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/CycloneDX/cyclonedx-javascript-library.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=20.18.0"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "ec-srv-web-frontend",
+      "version": "6.0.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0",
+      "purl": "pkg:npm/ec-srv-web-frontend@6.0.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "react-virtual",
+      "group": "@tanstack",
+      "version": "3.13.24",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@tanstack/react-virtual@3.13.24",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/react-virtual@3.13.24",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@tanstack/react-virtual/-/react-virtual-3.13.24.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "68826fcf9392921348859229622bebc6b3d3298b235bd533cbeb0ffe6c744b7b1ebf61f2bcf6fbc668db62fa24cc4a5f8181f2fc78f3276cc50044ee51f802a6"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/react-virtual"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "i18next",
+      "version": "23.16.8",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|i18next@23.16.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/i18next@23.16.8",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/i18next/-/i18next-23.16.8.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d3aaff4e2b6b33cf0c83915d51700a2fde9d24cce0a8b13976fdebc8102b6b8282c03f662789dd3934bde59bb29881a813eda1cdf75a31a9365f5d7f7aced95a"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/i18next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-arborist",
+      "version": "3.5.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-arborist@3.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-arborist@3.5.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-arborist/-/react-arborist-3.5.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "15d5ce2024adecfda1f8fc629f550b374d9be2aad72739cd72c860c30595b6e60c2d6489703db8e4f4381ce4a3fcbaf64f5b847a09a7126e4b6e7b3685452caa"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-arborist"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-dom@18.3.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-i18next",
+      "version": "15.7.4",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-i18next@15.7.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-i18next@15.7.4",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-i18next/-/react-i18next-15.7.4.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9f253c88a36b239b8325c874cfdf98e5712bdf86f4c24c988f7469fad7db6a1c6d96cc314828dc50bf47d27a97a3d211dffb796393ca200ddfc7731f53247d5f"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-i18next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-router-dom",
+      "version": "6.30.3",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-router-dom@6.30.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-router-dom@6.30.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a713dcbf501ccc3e2fb28ec6e19dd329cbe5c4aee0ed336ddff14d18c85fab29eda1cbd82a3f8609ab5f8a01838db2e8cc2e1b6a0b89d117828a0a032576f46a"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-router-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react",
+      "version": "18.3.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react@18.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react@18.3.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "virtual-core",
+      "group": "@tanstack",
+      "version": "3.14.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@tanstack/virtual-core@3.14.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40tanstack/virtual-core@3.14.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@tanstack/virtual-core/-/virtual-core-3.14.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "24b00da86cbf0fa9385239a1f13af6e651a29ae397362695c976820194b45bed77f74b000dd1a7c9475258d21f778f6079bb48c463228f8224b51573addaf5d9"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@tanstack/virtual-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "runtime",
+      "group": "@babel",
+      "version": "7.29.2",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40babel/runtime@7.29.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2620d2847e39cca1d6c867b864d551ac28c1cfc361f53326646d648784132bc8420535818bc0dafa2eecd5f270eff958a4ce1c71ea5235fab367f42f001062e6"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@babel/runtime"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-dnd-html5-backend",
+      "version": "14.1.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-dnd-html5-backend@14.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-dnd-html5-backend@14.1.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-dnd-html5-backend/-/react-dnd-html5-backend-14.1.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e8e35ea840b75ca55fe1e5663137b4a0f76cf9ce41f45a328fca7f64a2dbee42f6aa1f42398c62047bf7b3377a833b6a8bf79f926ae2cb02d45653e8b6aa09cb"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-dnd-html5-backend"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-dnd",
+      "version": "14.0.5",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-dnd@14.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-dnd@14.0.5",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-dnd/-/react-dnd-14.0.5.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f62d634a06f2570d042e5115b7f364094931cb58668493a478fa021fbd77bbbe6fcc71b25e13c39b6f282df73634c4818d944cd58fb04631d7253dec3eb4f2f8"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-dnd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-window",
+      "version": "1.8.11",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-window@1.8.11",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-window@1.8.11",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-window/-/react-window-1.8.11.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f9245b5154f6b1c69d805496c7e4753fbe78c473c4aaf71f49f557d7441883a3ce3b3f9636090de3ca52f81b5934830688bd4762b484882930b0c4b5e50a2011"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-window"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "redux",
+      "version": "5.0.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|redux@5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/redux@5.0.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/redux/-/redux-5.0.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "33dfc42ea17a7f2f05c269299c5d12dd828ea8cca8589e3e092e447e0d9cb77a18f5d690bddfcf73bd45a4666c56c6e5dc2a5bf8821c8c10d49e7c817506eae3"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "use-sync-external-store",
+      "version": "1.6.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|use-sync-external-store@1.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/use-sync-external-store@1.6.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3e9e864b018ffcdacf22bc551402243907b2c3c9457a73878a34169144eb0efac5e002eaca53f60bf28291e4bd76950cdcabd84508676b9bedec82fde7e650f7"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/use-sync-external-store"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|loose-envify@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/loose-envify@1.4.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "972bb13c6aff59f86b95e9b608bfd472751cd7372a280226043cee918ed8e45ff242235d928ebe7d12debe5c351e03324b0edfeb5d54218e34f04b71452a0add"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/loose-envify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scheduler",
+      "version": "0.23.2",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|scheduler@0.23.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/scheduler@0.23.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "50e4a1b0fc33ecdacc52a851eadd215a315dbaf3b36edbfbb680c7d7f848adf44d2030679c159dd02c094c6bd3a67815966c0609d3fdfd997fb55ac3a9cb98cd"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/scheduler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "html-parse-stringify",
+      "version": "3.0.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|html-parse-stringify@3.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/html-parse-stringify@3.0.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/html-parse-stringify/-/html-parse-stringify-3.0.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2a49c9e7491322727ba8849c1778de68546932913cfe57e24ddcdffedc17c8f04b006acb4539a4cf701d4e729e878d17f24f4bd9f758c04a7fe365865c844672"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/html-parse-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typescript",
+      "version": "5.9.3",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|typescript@5.9.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:npm/typescript@5.9.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/typescript"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "router",
+      "group": "@remix-run",
+      "version": "1.23.2",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@remix-run/router@1.23.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40remix-run/router@1.23.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@remix-run/router/-/router-1.23.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "21cea6d94feb3234e48444486bfd19b5724fd7b4148b609b584edcab1e09e7c33c680dd04df5bed94950e29b2f4d7f483b545f35584ade97297637a3ecbfaddb"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@remix-run/router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-router",
+      "version": "6.30.3",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-router@6.30.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-router@6.30.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-router/-/react-router-6.30.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5d19e56ca3139a4b4192308b13cfd77191659c7bebd8bb5daf57895f889d2f9e7ff416ce473c9911a2240450e1146084581048b6c56b0f1c31de09e2b0c8ad77"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "dnd-core",
+      "version": "14.0.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/dnd-core@14.0.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/dnd-core/-/dnd-core-14.0.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f8f552d953d380a14f616a37bc014403c58f6d37fbff1a38dd389f1fd1bc4b52aa9eb42ed28efb037ba7ac5e723ae832e26233ecae7001514751c85aef0b33e8"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/dnd-core"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "redux",
+          "version": "4.2.1",
+          "bom-ref": "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1|redux@4.2.1",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "purl": "pkg:npm/redux@4.2.1",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/redux/-/redux-4.2.1.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "2c0518cf895cf83a3cfe0eda7916bc264c8312b2ba7a4b2d41aa9642b3515bffcc6354ef084a4cb694d6be543e14f6d60b1f978b1bbfe921ede4dd0747e481e3"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/dnd-core/node_modules/redux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "invariant",
+      "group": "@react-dnd",
+      "version": "2.0.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@react-dnd/invariant@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40react-dnd/invariant@2.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@react-dnd/invariant/-/invariant-2.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c4be1109004204327e191c0a4c5846516f065dae32a037c9acf6cb6e5737534f5c892fbd6495c9dd0adcb3fc7620e0ce748139910c6f32613650acaa52272d53"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@react-dnd/invariant"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "shallowequal",
+      "group": "@react-dnd",
+      "version": "2.0.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@react-dnd/shallowequal@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40react-dnd/shallowequal@2.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@react-dnd/shallowequal/-/shallowequal-2.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3dcfc015377067010a271149be5c6b4a619efdd8be6803819fad2cade9aba4ba3a548ffa72689460d370948e4a358b6d83bbb2a7303720b3cc3e0c41d8661912"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@react-dnd/shallowequal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react",
+      "group": "@types",
+      "version": "18.3.28",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@types/react@18.3.28",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40types/react@18.3.28",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@types/react/-/react-18.3.28.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cfd557a42ecc5ab85f5a2a62b6335d8026aea0c2d174820b42c00457e65eb08cc1abfa149719349b702966e3050977674b853b2ab23e977591504190f0ad502b"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@types/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|fast-deep-equal@3.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "7f7a90f68432f63d808417bf1fd542f75c0b98a042094fe00ce9ca340606e61b303bb04b2a3d3d1dce4760dcfd70623efb19690c22200da8ad56cd3701347ce1"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/fast-deep-equal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "hoist-non-react-statics",
+      "version": "3.3.2",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|hoist-non-react-statics@3.3.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:npm/hoist-non-react-statics@3.3.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/hoist-non-react-statics/-/hoist-non-react-statics-3.3.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fe01a2bf18bc24f296366fd6d234a6cdc30fa5fa4f2dcddd63fe86c615f6850f621a3dda0df925578113ecd8caa528a72e9279bda7daf62886204660d7449f07"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/hoist-non-react-statics"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "memoize-one",
+      "version": "5.2.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|memoize-one@5.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/memoize-one@5.2.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/memoize-one/-/memoize-one-5.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cd88b0b5951c6325caa3f9e9f7a00664072493e1565ac51d2777071869a577bf8086f716990c86098521d6173843fa643a16fae5d411fe9a82c8ad1c39a1f3e1"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/memoize-one"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|js-tokens@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/js-tokens@4.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "45d2547e5704ddc5332a232a420b02bb4e853eef5474824ed1b7986cf84737893a6a9809b627dca02b53f5b7313a9601b690f690233a49bce0e026aeb16fcf29"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/js-tokens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "void-elements",
+      "version": "3.1.0",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|void-elements@3.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/void-elements@3.1.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/void-elements/-/void-elements-3.1.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "0e1c738791d9ba21d085bbd35bd00c7ad15f0470cc629a36dd4a3d6ed3d781d60ffb74f94bea7e8e0372eeca6b6bebde62104fd9d09283147f8b6634da1e7feb"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/void-elements"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "asap",
+      "group": "@react-dnd",
+      "version": "4.0.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@react-dnd/asap@4.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40react-dnd/asap@4.0.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@react-dnd/asap/-/asap-4.0.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "90bcb43c90c3c2fc304d7c6a4c534002594f1c3ef7032704f72a567a59ff220ba818111bbc570f0db095d371b9d9b11c0b913e620ba9044d15cc719d0bc4885e"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@react-dnd/asap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prop-types",
+      "group": "@types",
+      "version": "15.7.15",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|@types/prop-types@15.7.15",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40types/prop-types@15.7.15",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "17a6c4c9a995f632860050449a54277ac44f18e42a4b6f94c22d049b5e717a73b11da7f686fe8bf180959f7acf74f24e8897cf8829cb211cafc156aa318dcc23"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@types/prop-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "csstype",
+      "version": "3.2.3",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|csstype@3.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/csstype@3.2.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cf51c629c632db103c00641fc2b9f43c0cbe3c1ed7fc64a3dd45495bda8aca7e37c566be825e675e6538aaa2cc4735952c50bc2aeb145fc4ffd240a2398a4021"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/csstype"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-is",
+      "version": "16.13.1",
+      "bom-ref": "ec-srv-web-frontend@6.0.0|react-is@16.13.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-is@16.13.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "db87baca71361fe38ab7892ab0ebcd77c901a55eb9ce8c5b038055b04381dc0455590922fc31f3694a02e4ab8e37f06271c0da0824d906e39c7d9b3bd2447c6d"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-is"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ec-srv-web-frontend@6.0.0",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@tanstack/react-virtual@3.13.24",
+        "ec-srv-web-frontend@6.0.0|i18next@23.16.8",
+        "ec-srv-web-frontend@6.0.0|react-arborist@3.5.0",
+        "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+        "ec-srv-web-frontend@6.0.0|react-i18next@15.7.4",
+        "ec-srv-web-frontend@6.0.0|react-router-dom@6.30.3",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@tanstack/react-virtual@3.13.24",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@tanstack/virtual-core@3.14.0",
+        "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|i18next@23.16.8",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-arborist@3.5.0",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|react-dnd-html5-backend@14.1.0",
+        "ec-srv-web-frontend@6.0.0|react-dnd@14.0.5",
+        "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+        "ec-srv-web-frontend@6.0.0|react-window@1.8.11",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1",
+        "ec-srv-web-frontend@6.0.0|redux@5.0.1",
+        "ec-srv-web-frontend@6.0.0|use-sync-external-store@1.6.0"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|loose-envify@1.4.0",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1",
+        "ec-srv-web-frontend@6.0.0|scheduler@0.23.2"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-i18next@15.7.4",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2",
+        "ec-srv-web-frontend@6.0.0|html-parse-stringify@3.0.1",
+        "ec-srv-web-frontend@6.0.0|i18next@23.16.8",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1",
+        "ec-srv-web-frontend@6.0.0|typescript@5.9.3"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-router-dom@6.30.3",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@remix-run/router@1.23.2",
+        "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+        "ec-srv-web-frontend@6.0.0|react-router@6.30.3",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react@18.3.1",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|loose-envify@1.4.0"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@tanstack/virtual-core@3.14.0"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-dnd-html5-backend@14.1.0",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-dnd@14.0.5",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@react-dnd/invariant@2.0.0",
+        "ec-srv-web-frontend@6.0.0|@react-dnd/shallowequal@2.0.0",
+        "ec-srv-web-frontend@6.0.0|@types/react@18.3.28",
+        "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1",
+        "ec-srv-web-frontend@6.0.0|fast-deep-equal@3.1.3",
+        "ec-srv-web-frontend@6.0.0|hoist-non-react-statics@3.3.2",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-window@1.8.11",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2",
+        "ec-srv-web-frontend@6.0.0|memoize-one@5.2.1",
+        "ec-srv-web-frontend@6.0.0|react-dom@18.3.1",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|redux@5.0.1"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|use-sync-external-store@1.6.0",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|loose-envify@1.4.0",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|js-tokens@4.0.0"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|scheduler@0.23.2",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|loose-envify@1.4.0"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|html-parse-stringify@3.0.1",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|void-elements@3.1.0"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|typescript@5.9.3"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@remix-run/router@1.23.2"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-router@6.30.3",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@remix-run/router@1.23.2",
+        "ec-srv-web-frontend@6.0.0|react@18.3.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@react-dnd/asap@4.0.1",
+        "ec-srv-web-frontend@6.0.0|@react-dnd/invariant@2.0.0",
+        "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1|redux@4.2.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|dnd-core@14.0.1|redux@4.2.1",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@babel/runtime@7.29.2"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@react-dnd/invariant@2.0.0"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@react-dnd/shallowequal@2.0.0"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@types/react@18.3.28",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|@types/prop-types@15.7.15",
+        "ec-srv-web-frontend@6.0.0|csstype@3.2.3"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|fast-deep-equal@3.1.3"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|hoist-non-react-statics@3.3.2",
+      "dependsOn": [
+        "ec-srv-web-frontend@6.0.0|react-is@16.13.1"
+      ]
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|memoize-one@5.2.1"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|js-tokens@4.0.0"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|void-elements@3.1.0"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@react-dnd/asap@4.0.1"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|@types/prop-types@15.7.15"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|csstype@3.2.3"
+    },
+    {
+      "ref": "ec-srv-web-frontend@6.0.0|react-is@16.13.1"
+    }
+  ]
+}

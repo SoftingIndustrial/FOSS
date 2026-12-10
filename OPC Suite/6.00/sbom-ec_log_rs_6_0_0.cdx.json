@@ -1,0 +1,456 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:d6a61d27-2c84-4eda-94fa-e4f68ee136e2",
+  "metadata": {
+    "timestamp": "2026-12-08T15:03:30.800733200Z",
+    "tools": [
+      {
+        "vendor": "CycloneDX",
+        "name": "cargo-cyclonedx",
+        "version": "0.5.10"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "bom-ref": "ec_log_rs 6.0.0",
+      "name": "ec_log_rs",
+      "version": "6.0.0",
+      "scope": "required"
+    },
+    "properties": [
+      {
+        "name": "cdx:rustc:sbom:target:triple",
+        "value": "i686-pc-windows-msvc"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "cfg-if 1.0.4 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Alex Crichton <alex@alexcrichton.com>",
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "description": "A macro to ergonomically define an item depending on a large number of #[cfg] parameters. Structured like an if-else chain, the first matching branch is the item that gets emitted. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/cfg-if@1.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/rust-lang/cfg-if"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "flume 0.11.1 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Joshua Barretto <joshua.s.barretto@gmail.com>",
+      "name": "flume",
+      "version": "0.11.1",
+      "description": "A blazingly fast multi-producer channel",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:cargo/flume@0.11.1",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/flume"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/zesterer/flume"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "futures-core 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)",
+      "name": "futures-core",
+      "version": "0.3.31",
+      "description": "The core traits and types in for the `futures` library. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/futures-core@0.3.31",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://rust-lang.github.io/futures-rs"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/rust-lang/futures-rs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "futures-sink 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)",
+      "name": "futures-sink",
+      "version": "0.3.31",
+      "description": "The asynchronous `Sink` trait for the futures-rs library. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/futures-sink@0.3.31",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://rust-lang.github.io/futures-rs"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/rust-lang/futures-rs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "getrandom 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "The Rand Project Developers",
+      "name": "getrandom",
+      "version": "0.2.16",
+      "description": "A small cross-platform library for retrieving random data from system source",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/getrandom@0.2.16",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/getrandom"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/rust-random/getrandom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lock_api 0.4.14 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Amanieu d'Antras <amanieu@gmail.com>",
+      "name": "lock_api",
+      "version": "0.4.14",
+      "description": "Wrappers to create fully-featured Mutex and RwLock types. Compatible with no_std.",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/lock_api@0.4.14",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Amanieu/parking_lot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nanorand 0.7.0 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Lucy <lucy@absolucy.moe>",
+      "name": "nanorand",
+      "version": "0.7.0",
+      "description": "A tiny, fast, zero-dep library for random number generation.",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ],
+      "purl": "pkg:cargo/nanorand@0.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Absolucy/nanorand-rs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "parking_lot 0.12.5 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Amanieu d'Antras <amanieu@gmail.com>",
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "description": "More compact and efficient implementations of the standard synchronization primitives.",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/parking_lot@0.12.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Amanieu/parking_lot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "parking_lot_core 0.9.12 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Amanieu d'Antras <amanieu@gmail.com>",
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "description": "An advanced API for creating custom synchronization primitives.",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/parking_lot_core@0.9.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Amanieu/parking_lot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pin-project-lite 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)",
+      "name": "pin-project-lite",
+      "version": "0.2.16",
+      "description": "A lightweight version of pin-project written with declarative macros. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:cargo/pin-project-lite@0.2.16",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/taiki-e/pin-project-lite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "scopeguard 1.2.0 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "bluss",
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "description": "A RAII scope guard that will run a given closure when it goes out of scope, even if the code between panics (assuming unwinding panic).  Defines the macros `defer!`, `defer_on_unwind!`, `defer_on_success!` as shorthands for guards with one of the implemented strategies. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/scopeguard@1.2.0",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/scopeguard/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/bluss/scopeguard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "smallvec 1.15.1 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "The Servo Project Developers",
+      "name": "smallvec",
+      "version": "1.15.1",
+      "description": "'Small vector' optimization: store up to a small number of items on the stack",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/smallvec@1.15.1",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/smallvec/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/servo/rust-smallvec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "spin 0.9.8 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Mathijs van de Nes <git@mathijs.vd-nes.nl>, John Ericson <git@JohnEricson.me>, Joshua Barretto <joshua.s.barretto@gmail.com>",
+      "name": "spin",
+      "version": "0.9.8",
+      "description": "Spin-based synchronization primitives",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/spin@0.9.8",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mvdnes/spin-rs.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tokio 1.48.0 (registry+https://github.com/rust-lang/crates.io-index)",
+      "author": "Tokio Contributors <team@tokio.rs>",
+      "name": "tokio",
+      "version": "1.48.0",
+      "description": "An event-driven, non-blocking I/O platform for writing asynchronous I/O backed applications. ",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/tokio@1.48.0",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tokio.rs"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/tokio-rs/tokio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows-link 0.2.1 (registry+https://github.com/rust-lang/crates.io-index)",
+      "name": "windows-link",
+      "version": "0.2.1",
+      "description": "Linking for Windows",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:cargo/windows-link@0.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/microsoft/windows-rs"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "cfg-if 1.0.4 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "ec_log_rs 6.0.0",
+      "dependsOn": [
+        "flume 0.11.1 (registry+https://github.com/rust-lang/crates.io-index)",
+        "parking_lot 0.12.5 (registry+https://github.com/rust-lang/crates.io-index)",
+        "smallvec 1.15.1 (registry+https://github.com/rust-lang/crates.io-index)",
+        "tokio 1.48.0 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "flume 0.11.1 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "futures-core 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)",
+        "futures-sink 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)",
+        "nanorand 0.7.0 (registry+https://github.com/rust-lang/crates.io-index)",
+        "spin 0.9.8 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "futures-core 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "futures-sink 0.3.31 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "getrandom 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "cfg-if 1.0.4 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "lock_api 0.4.14 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "scopeguard 1.2.0 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "nanorand 0.7.0 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "getrandom 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "parking_lot 0.12.5 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "lock_api 0.4.14 (registry+https://github.com/rust-lang/crates.io-index)",
+        "parking_lot_core 0.9.12 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "parking_lot_core 0.9.12 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "cfg-if 1.0.4 (registry+https://github.com/rust-lang/crates.io-index)",
+        "smallvec 1.15.1 (registry+https://github.com/rust-lang/crates.io-index)",
+        "windows-link 0.2.1 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "pin-project-lite 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "scopeguard 1.2.0 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "smallvec 1.15.1 (registry+https://github.com/rust-lang/crates.io-index)"
+    },
+    {
+      "ref": "spin 0.9.8 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "lock_api 0.4.14 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "tokio 1.48.0 (registry+https://github.com/rust-lang/crates.io-index)",
+      "dependsOn": [
+        "pin-project-lite 0.2.16 (registry+https://github.com/rust-lang/crates.io-index)"
+      ]
+    },
+    {
+      "ref": "windows-link 0.2.1 (registry+https://github.com/rust-lang/crates.io-index)"
+    }
+  ]
+}
