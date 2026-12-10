@@ -1,0 +1,705 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.5",
+  "serialNumber" : "urn:uuid:e9f61014-dbbf-4494-a358-3a4173aa8884",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-10T09:42:56Z",
+    "tools" : {
+      "components" : [
+        {
+          "type" : "application",
+          "supplier" : {
+            "name" : "OWASP"
+          },
+          "name" : "Dependency-Track",
+          "version" : "5.2.0"
+        }
+      ]
+    },
+    "component" : {
+      "type" : "application",
+      "bom-ref" : "767f5e2e-b12f-4fc2-b7cf-800771c6307f",
+      "name" : "DataFEED OPC Suite",
+      "version" : "6.00"
+    }
+  },
+  "components" : [
+    {
+      "type" : "framework",
+      "bom-ref" : "opcuacpptk@6.90.1",
+      "author" : "Softing Industrial Automation GmbH",
+      "group" : "Softing Industrial Automation GmbH",
+      "name" : "opcua_cpp_sdk",
+      "version" : "6.90.1",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Commercial"
+          }
+        }
+      ],
+      "copyright" : "Copyright © Softing Industrial Automation GmbH",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://industrial.softing.com/de/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "common 6.0.0",
+      "name": "common",
+      "version": "6.0.0",
+      "scope": "required",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Commercial"
+          }
+        }
+      ],
+      "copyright" : "Copyright © Softing Industrial Automation GmbH",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://industrial.softing.com/de/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ec_log_rs 6.0.0",
+      "name": "ec_log_rs",
+      "version": "6.0.0",
+      "scope": "required",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Commercial"
+          }
+        }
+      ],
+      "copyright" : "Copyright © Softing Industrial Automation GmbH",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://industrial.softing.com/de/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ec_srv_web 6.0.0",
+      "name": "ec_srv_web",
+      "version": "6.0.0",
+      "scope": "required",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Commercial"
+          }
+        }
+      ],
+      "copyright" : "Copyright © Softing Industrial Automation GmbH",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://industrial.softing.com/de/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ec_srv_web_frontend 6.0.0",
+      "name": "ec_srv_web_frontend",
+      "version": "6.0.0",
+      "scope": "required",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Commercial"
+          }
+        }
+      ],
+      "copyright" : "Copyright © Softing Industrial Automation GmbH",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://industrial.softing.com/de/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "4b468c2e-63cb-41e3-8c75-422c8490a50d",
+      "author" : "B&R Industrial Automation",
+      "group" : "B&R Industrial Automation",
+      "name" : "B&R PVI Communication Library",
+      "version" : "4.3.4.114",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Free"
+          }
+        }
+      ],
+      "copyright" : "Copyright © B&R",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://www.br-automation.com/en/products/software/automation-software/automation-netpvi/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "34fccf74-06a7-4cf7-9b35-6640f59e1dc0",
+      "supplier" : {
+        "name" : "Softing Industrial GmbH"
+      },
+      "group" : "Softing Industrial GmbH",
+      "name" : "common",
+      "version" : "6.00.0",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "4eccace5-59e6-4b0b-a7f3-41b2a2a55141",
+      "supplier" : {
+        "name" : "Softing Industrial Automation GmbH"
+      },
+      "group" : "Softing Industrial GmbH",
+      "name" : "ec_log_rs",
+      "version" : "6.00.0",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "a04336c9-f9bb-4250-a5d7-2e308814e497",
+      "supplier" : {
+        "name" : "Softing Industrial Automation GmbH"
+      },
+      "group" : "Softing Industrial GmbH",
+      "name" : "ec_srv_web",
+      "version" : "6.00.0",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "application",
+      "bom-ref" : "58f3f485-2e81-47b1-9ffb-1b6553569b0e",
+      "supplier" : {
+        "name" : "Softing Industrial GmbH"
+      },
+      "group" : "Softing Industrial GmbH",
+      "name" : "ec_srv_web_frontend",
+      "version" : "6.00.0",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "02ba06e5-bb60-468b-a5ec-5f34a113b6b2",
+      "supplier" : {
+        "name" : "FANUC"
+      },
+      "group" : "FANUC",
+      "name" : "FOCAS 2",
+      "version" : "6.15.0.2",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Free"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "5cc477c8-5950-49a0-a5ec-6bec2913bdc3",
+      "group" : "MongoDb",
+      "name" : "Libbson",
+      "version" : "2.4.0.0",
+      "description" : "https://mongoc.org/libbson/1.15.1/index.html",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "copyright" : "Copyright 2017, MongoDB, Inc.Created using Sphinx 1.8.3",
+      "cpe" : "cpe:2.3:a:mongodb:libbson:2.4.0:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "efec3b83-43f5-43c2-80a4-4dc17d318433",
+      "group" : "Open SSL Project authors",
+      "name" : "LibCrypto32MD",
+      "version" : "3.0.18",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "d1a9b110-4a31-4185-88ca-278423245091",
+      "group" : "Warmcat (Andy Green)",
+      "name" : "LibWebSockets",
+      "version" : "3.1.0",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "cpe" : "cpe:2.3:a:warmcat:libwebsockets:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "ce11aa9e-46c1-42e7-89d8-01d097c8babd",
+      "group" : "Libzip.org",
+      "name" : "Libzip",
+      "version" : "1.11.4",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-3-Clause-Clear"
+          }
+        }
+      ],
+      "cpe" : "cpe:2.3:a:libzip:libzip:1.11.4:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "machine-learning-model",
+      "bom-ref" : "2de0b0e8-dbcf-47e6-b180-af25af91e9bb",
+      "group" : "X-Formation",
+      "name" : "LM-X",
+      "version" : "5.5.11",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "a1a0938e-2675-4af7-94b9-d164c158bfab",
+      "group" : "PUC University RIO DE Janeiro",
+      "name" : "Lua",
+      "version" : "5.5.0",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 1994–2022 Lua.org, PUC-Rio.",
+      "cpe" : "cpe:2.3:a:lua:lua:5.5.0:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "d9293fd2-07f1-4a9f-bb99-9dff8b7c6adc",
+      "group" : "Microsoft Corp.",
+      "name" : "Microsoft Visual C++ Redistributables",
+      "version" : "14.52.37029.0",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MS-PL"
+          }
+        }
+      ],
+      "copyright" : "Copyright Microsoft Corporation"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "d3ab25f0-503d-468c-8dff-f2c4b4b15213",
+      "group" : "MongoDb",
+      "name" : "MongoDB C++ Driver",
+      "version" : "2.4.0",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 2020 MongoDB, Inc.",
+      "cpe" : "cpe:2.3:a:mongodb:c_driver:2.4.0:*:*:*:*:mongodb:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "6fe9d018-6870-4139-b2c0-b028b71c291e",
+      "group" : "https://mosquitto.org/",
+      "name" : "Mosquitto MQTT Broker",
+      "version" : "2.0.20",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-1.0"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 2007, Eclipse Foundation, Inc. and its licensors. Author: Roger Light",
+      "cpe" : "cpe:2.3:a:eclipse:mosquitto:2.0.20:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "e92ba1b5-b246-4cff-a7b7-8e62719a8c3a",
+      "author" : "beltoforion.de",
+      "group" : "beltoforion.de",
+      "name" : "MU Parser",
+      "version" : "4.0.7",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-2-Clause"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 2012, Ingo Berg",
+      "externalReferences" : [
+        {
+          "type" : "distribution",
+          "url" : "https://github.com/beltoforion/muparserx/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "d7aa51e0-6dd7-4993-a703-49cd1550d64b",
+      "group" : "net-snmp.org",
+      "name" : "NetSNMP",
+      "version" : "5.7.2",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright" : "Copyright 1989, 1991, 1992 by Carnegie Mellon University. Derivative Work - 1996, 1998-2000 Copyright 1996, 1998-2000 The Regents of the University of California.Copyright © 2001-2003, Networks Associates Technology, Inc. copyright © 2001-2003, Cambridge Broadband Ltd.Copyright © 2003 Sun Microsystems, Inc., 4150 Network Circle, Santa Clara, California 95054, U.S.A. Copyright © 2003-2009, Sparta, Inc. Copyright © 2004, Cisco, Inc and Information Network Center of Beijing University of Posts and Telecommunications. Copyright © Fabasoft R&D Software GmbH & Co KG, 2003 oss@fabasoft.com Author: Bernhard Penz. Copyright © 2007 Apple Inc. Copyright © 2009, ScienceLogic, LLC"
+    },
+    {
+      "type" : "framework",
+      "bom-ref" : "1fe4b1b4-7a49-4134-b7fe-f36d8f9b9dad",
+      "group" : "Softing Industrial GmbH",
+      "name" : "OPC Classic SDK",
+      "version" : "4.31.27.4017",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "framework",
+      "bom-ref" : "005a3f30-884f-49bb-a525-b19a970b8026",
+      "group" : "Softing Industrial GmbH",
+      "name" : "OPCUA CPP SDK",
+      "version" : "6.90.1.31662",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "d92fe306-d1ed-48b2-8cae-5cd58265b69e",
+      "group" : "OPC Foundation",
+      "name" : "OPC UA LDS",
+      "version" : "3.0.6",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Reciprocal Community License 1.0"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "c1888ec3-ce29-42e2-950a-874e50d0a49f",
+      "group" : "Open SSL Software Services Inc",
+      "name" : "OpenSSL",
+      "version" : "1.1.1.22",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "cpe" : "cpe:2.3:a:openssl:openssl:1.1.1v:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "60570811-6202-49ff-ae21-8fad3c19d0df",
+      "group" : "Open SSL Software Services Inc",
+      "name" : "OpenSSL",
+      "version" : "3.0.18",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 1996 - 2020",
+      "cpe" : "cpe:2.3:a:openssl:openssl:3.0.18:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "77f71c91-0536-4ad1-b03f-79687ebaae0d",
+      "group" : "Eclipse Paho",
+      "name" : "Paho.mqtt.c",
+      "version" : "1.3.16",
+      "description" : "https://github.com/eclipse-paho/paho.mqtt.c",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "copyright" : "Copyright IBM Corp. 2009, 2020 Authors(s):Ian Craggs",
+      "purl" : "pkg:github/eclipse/paho.mqtt.c"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "fcbc7585-b48d-43b3-994e-2323f90c68f4",
+      "group" : "Qt Group",
+      "name" : "Qt",
+      "version" : "5.15.19",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "LGPL-3.0-linking-exception"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 2020 The Qt Company",
+      "cpe" : "cpe:2.3:a:qt:qt:5.15.19:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "bdf1ef9b-aa9a-4195-a022-83549a0297bf",
+      "group" : "Thales Group",
+      "name" : "Sentinel LDK (HASP HL)",
+      "version" : "10.31.7.196235",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ],
+      "cpe" : "cpe:2.3:a:thalesgroup:sentinel_ldk:10.31.7:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "application",
+      "bom-ref" : "8e1fb597-d7fb-4827-95ec-c49b8c1c18e5",
+      "group" : "Softing Industrial GmbH",
+      "name" : "Softing License Manager",
+      "version" : "4.67.0",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Commercial"
+          }
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "ce61d0fb-ac43-435a-a380-6dba48401ef9",
+      "group" : "SQLite",
+      "name" : "sqlite",
+      "version" : "3.27.1",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Free"
+          }
+        }
+      ],
+      "cpe" : "cpe:2.3:a:sqlite:sqlite:3.45.1:*:*:*:*:*:*:*"
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "f4261dfe-dc3f-4858-832b-5baee6ff5016",
+      "group" : "Public Domain",
+      "name" : "TinyXML 2 XML Parser",
+      "version" : "11.0.3",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Zlib"
+          }
+        }
+      ],
+      "copyright" : "Copyright © 2020 GitHub, Inc.",
+      "cpe" : "cpe:2.3:a:tinyxml2_project:tinyxml2:11.0.3:*:*:*:*:*:*:*"
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "767f5e2e-b12f-4fc2-b7cf-800771c6307f",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "4b468c2e-63cb-41e3-8c75-422c8490a50d",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "34fccf74-06a7-4cf7-9b35-6640f59e1dc0",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "4eccace5-59e6-4b0b-a7f3-41b2a2a55141",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "a04336c9-f9bb-4250-a5d7-2e308814e497",
+      "dependsOn" : [
+        "34fccf74-06a7-4cf7-9b35-6640f59e1dc0"
+      ]
+    },
+    {
+      "ref" : "58f3f485-2e81-47b1-9ffb-1b6553569b0e",
+      "dependsOn" : [
+        "34fccf74-06a7-4cf7-9b35-6640f59e1dc0"
+      ]
+    },
+    {
+      "ref" : "02ba06e5-bb60-468b-a5ec-5f34a113b6b2",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "5cc477c8-5950-49a0-a5ec-6bec2913bdc3",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "efec3b83-43f5-43c2-80a4-4dc17d318433",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "d1a9b110-4a31-4185-88ca-278423245091",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "ce11aa9e-46c1-42e7-89d8-01d097c8babd",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "2de0b0e8-dbcf-47e6-b180-af25af91e9bb",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "a1a0938e-2675-4af7-94b9-d164c158bfab",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "d9293fd2-07f1-4a9f-bb99-9dff8b7c6adc",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "d3ab25f0-503d-468c-8dff-f2c4b4b15213",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "6fe9d018-6870-4139-b2c0-b028b71c291e",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "e92ba1b5-b246-4cff-a7b7-8e62719a8c3a",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "d7aa51e0-6dd7-4993-a703-49cd1550d64b",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "1fe4b1b4-7a49-4134-b7fe-f36d8f9b9dad",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "005a3f30-884f-49bb-a525-b19a970b8026",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "d92fe306-d1ed-48b2-8cae-5cd58265b69e",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "c1888ec3-ce29-42e2-950a-874e50d0a49f",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "60570811-6202-49ff-ae21-8fad3c19d0df",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "77f71c91-0536-4ad1-b03f-79687ebaae0d",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "fcbc7585-b48d-43b3-994e-2323f90c68f4",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "bdf1ef9b-aa9a-4195-a022-83549a0297bf",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "8e1fb597-d7fb-4827-95ec-c49b8c1c18e5",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "ce61d0fb-ac43-435a-a380-6dba48401ef9",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "f4261dfe-dc3f-4858-832b-5baee6ff5016",
+      "dependsOn" : [ ]
+    }
+  ]
+}
